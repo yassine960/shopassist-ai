@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Qdrant local storage
+.qdrant/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Raw datasets
+data/sql/raw/

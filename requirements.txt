@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+
+requests
+ollama
+
+sqlalchemy
+psycopg2-binary
+pandas
+
+qdrant-client
+sentence-transformers
+
+torch
+transformers
